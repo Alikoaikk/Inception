@@ -19,11 +19,10 @@ Each service has its own Dockerfile, built from `alpine:3.23`.
 - NGINX docs: https://nginx.org/en/docs/
 - WP-CLI: https://developer.wordpress.org/cli/commands/
 - MariaDB docs: https://mariadb.com/kb/en/documentation/
+- My Inception notes (Notion): https://spark-pantry-770.notion.site/Inception-40eb506b039380d7afadcae4fb9b010f
 
 **AI usage:** Claude was used to explain concepts (Docker, PID 1, volumes,
-TLS, php-fpm), guide the project step by step, help debug errors from the
-logs, and check the project against the subject. Every file was tested and
-understood before being kept.
+TLS, php-fpm)
 
 ## Project description
 - `srcs/docker-compose.yml` builds the 3 images, one network, two volumes, secrets.

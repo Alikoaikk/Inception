@@ -19,7 +19,13 @@ DB_PASSWORD=$(cat /run/secrets/db_password)
 . /run/secrets/credentials
 
 
+tries=0
 while ! mariadb-admin ping -h mariadb -u "$MYSQL_USER" -p"$DB_PASSWORD" --silent > /dev/null 2>&1; do
+    tries=$((tries + 1))
+    if [ "$tries" -ge 30 ]; then
+        echo "Error: MariaDB is not reachable after 30 tries"
+        exit 1
+    fi
     echo "Waiting for MariaDB..."
     sleep 2
 done

@@ -36,3 +36,6 @@ docker volume ls                  # volumes
 | `wordpress_data` | `/var/www/html`  | `/home/akoaik/data/wordpress` |
 
 Data survives `make down`; only `make fclean` deletes it.
+
+## More details
+My Inception notes (Notion): https://spark-pantry-770.notion.site/Inception-40eb506b039380d7afadcae4fb9b010f

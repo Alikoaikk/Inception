@@ -16,7 +16,7 @@ make down   # stop (data is kept)
 - Admin panel: **https://akoaik.42.fr/wp-admin**
 
 ## Credentials
-- User names: `srcs/.env` (admin `akoaik_boss`, user `akoaik_user`)
+- User names: `srcs/.env`
 - Passwords: `secrets/credentials.txt`, `secrets/db_password.txt`, `secrets/db_root_password.txt`
 
 ## Check it works
@@ -25,3 +25,6 @@ docker ps                                         # 3 containers "Up"
 make logs                                         # live logs
 docker exec wordpress wp user list --allow-root   # the 2 users
 ```
+
+## More details
+My Inception notes (Notion): https://spark-pantry-770.notion.site/Inception-40eb506b039380d7afadcae4fb9b010f
